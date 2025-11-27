@@ -1,0 +1,201 @@
+/* ===========================
+   GLOBAL STYLES
+   =========================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* ===========================
+   HEADER + NAVIGATION
+   =========================== */
+
+header {
+    background-color: #222;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+/* ===========================
+   SECTION BASE STYLES
+   =========================== */
+
+section {
+    padding: 3rem 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* ===========================
+   ABOUT ME SECTION
+   =========================== */
+
+#about-me p {
+    font-size: 1.1rem;
+    max-width: 800px;
+}
+
+/* ===========================
+   PROJECTS SECTION
+   =========================== */
+
+#projects article {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#projects figure {
+    margin: 0;
+}
+
+#projects img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* ===========================
+   SKILLS SECTION
+   =========================== */
+
+#skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+#skills li {
+    padding-left: 1.5rem;
+    margin-bottom: 0.5rem;
+    position: relative;
+}
+
+/* Add icon bullet using pseudo-element */
+#skills li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #2b8a3e;
+    font-weight: bold;
+}
+
+/* ===========================
+   CONTACT FORM
+   =========================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+button {
+    padding: 0.75rem;
+    font-size: 1rem;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus {
+    background-color: #444;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+@media (min-width: 768px) {
+    /* Projects layout: 2-column grid */
+    #projects {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    #projects article {
+        margin: 0;
+    }
+}
+
+/* MOBILE NAVIGATION EXAMPLE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+/* ===========================
+   RESPONSIVE IMAGES
+   =========================== */
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===========================
+   VENDOR PREFIXES (Cross-browser)
+   =========================== */
+
+button {
+    -webkit-transition: background-color 0.2s ease;
+    -moz-transition: background-color 0.2s ease;
+    -o-transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease;
+}
