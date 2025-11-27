@@ -161,7 +161,7 @@ button:focus {
 
 @media (min-width: 768px) {
     /* Projects layout: 2-column grid */
-    #projects {
+    .projects-grid {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 2rem;
